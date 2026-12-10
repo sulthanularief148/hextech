@@ -1,5 +1,7 @@
 # HexTech — Mobile & Laptop Repair Website
 
+**Live:** [hextech-fawn.vercel.app](https://hextech-fawn.vercel.app)
+
 **A responsive single-page website for HexTech, a mobile and laptop repair service, with animated sections and an EmailJS contact form.**
 
 Built with React 18, Vite and Tailwind CSS. The page introduces the business (mission, vision and values), lists its repair services and lets visitors send an enquiry by email without a back end.
